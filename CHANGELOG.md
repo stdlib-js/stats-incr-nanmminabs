@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-30)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`e603563`](https://github.com/stdlib-js/stdlib/commit/e60356381d57f3889cc1344536f12b51ae5b3594) - **feat:** add `stats/incr/nanmminabs` [(#8579)](https://github.com/stdlib-js/stdlib/pull/8579) _(by Lonercode, Philipp Burckhardt, stdlib-bot)_
 
 </details>
